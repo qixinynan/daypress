@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+expo-export/
+dist/
+*.tgz
+miniprogram/project.private.config.json
+.next/
+out/
+dist-h5/
+.swc/
+.taro/
+project.private.config.json

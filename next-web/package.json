@@ -1,0 +1,19 @@
+{
+  "name": "daypress-web",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "prepare:shared": "node scripts/prepare-shared.cjs",
+    "dev": "npm run prepare:shared && next dev --webpack",
+    "build": "npm run prepare:shared && next build --webpack"
+  },
+  "dependencies": {
+    "next": "^16",
+    "react": "^19.2",
+    "react-dom": "^19.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1",
+    "tailwindcss": "^4.1"
+  }
+}

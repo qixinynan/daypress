@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "daypress",
+    "slug": "daypress",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.islanddaily.press"
+    },
+    "android": {
+      "package": "app.islanddaily.press"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许 daypress 选择照片，为你的报纸配图。",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

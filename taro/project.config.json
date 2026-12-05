@@ -1,0 +1,9 @@
+{
+ "description": "daypress · Taro 微信小程序",
+ "miniprogramRoot": "dist/",
+ "compileType": "miniprogram",
+ "appid": "touristappid",
+ "projectname": "daypress-taro",
+ "libVersion": "3.8.0",
+ "setting": { "es6": true, "enhance": true, "minified": true, "urlCheck": true }
+}

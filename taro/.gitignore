@@ -1,0 +1,6 @@
+/dist/
+/dist-h5/
+/node_modules/
+/.taro/
+/src/edition.js
+/project.private.config.json

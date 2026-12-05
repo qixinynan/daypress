@@ -1,0 +1,14 @@
+{
+  "name": "daypress",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:web",
+    "build:web": "npm --prefix next-web run build && node scripts/stage-web.cjs",
+    "dev:web": "npm --prefix next-web run dev",
+    "build:weapp": "npm --prefix taro run build:weapp",
+    "sync:expo": "node scripts/sync-expo.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "start": "node scripts/serve.cjs"
+  }
+}

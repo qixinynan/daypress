@@ -1,0 +1,4 @@
+page,body {background:#ffffff;color:#171717;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+body{margin:0}
+taro-button-core, button {line-height:1.3}
+taro-button-core::after, button::after{border:none}
